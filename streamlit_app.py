@@ -2,6 +2,9 @@ import streamlit as st
 import requests
 import pandas as pd
 import matplotlib.pyplot as plt
+import streamlit as st
+
+st.write("App started...")
 
 st.set_page_config(page_title="Financial Fraud Detector", layout="wide")
 
