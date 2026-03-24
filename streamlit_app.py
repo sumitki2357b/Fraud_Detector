@@ -27,7 +27,7 @@ if file:
 
             try:
                 res = requests.post(
-                    ""YOUR_BACKEND_URL/predict"",
+                    ""https://fraud-detector-4j4o.onrender.com"",
                     files={"file": file}
                 )
 
